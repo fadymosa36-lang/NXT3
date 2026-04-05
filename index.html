@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>محمد عبدالعظيم | Cybersecurity Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <canvas id="matrixCanvas"></canvas>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">M<span class="highlight">A</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ================= SECTION: HOME ================= -->
+        <section id="home" class="section">
+            <div class="container">
+                <div class="hero hero-left-right">
+                    <div class="hero-left">
+                        <h1 class="hero-name">Mohamed <span class="highlight">Abdel-Azim</span></h1>
+                        <p class="hero-badge">Cyber Security Student</p>
+                        <p class="hero-description-left">Protecting systems, networks, and data from cyber threats with passion and precision.</p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn-primary nav-link"><i class="fas fa-shield-alt"></i> View My Work</a>
+                            <a href="#contact" class="btn-secondary nav-link"><i class="fas fa-paper-plane"></i> Contact Me</a>
+                        </div>
+                    </div>
+                    <div class="hero-right">
+                        <div class="animated-square">
+                        <img src="./WhatsApp Image 2026-04-05 at 8.25.29 PM.jpeg" alt=" " width="300px" height="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-card">
+                        <i class="fas fa-bug"></i>
+                        <h3>2+</h3>
+                        <p>Security Projects</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-certificate"></i>
+                        <h3>NTI</h3>
+                        <p>Training Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-tools"></i>
+                        <h3>5+</h3>
+                        <p>Security Tools</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION: ABOUT ================= -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2><i class="fas fa-user-secret"></i> About Me</h2>
+                    <p>Get to know me better</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Who I Am</h3>
+                        <p>I am a Cyber Security student with a strong interest in protecting systems, networks, and data from cyber threats. I am passionate about learning and continuously developing my skills in information security, vulnerability analysis, and risk management.</p>
+                    </div>
+                    <div class="about-card">
+                        <i class="fas fa-bullseye"></i>
+                        <h3>My Goal</h3>
+                        <p>I aim to build a solid foundation in cyber security and contribute to securing digital environments through practical knowledge and hands-on experience.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h3><i class="fas fa-shield-alt"></i> Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card"><i class="fas fa-network-wired"></i> Networking Fundamentals</div>
+                        <div class="skill-card"><i class="fab fa-windows"></i> Windows & Linux</div>
+                        <div class="skill-card"><i class="fas fa-eye"></i> Wireshark, Nmap</div>
+                        <div class="skill-card"><i class="fab fa-python"></i> Python Programming</div>
+                        <div class="skill-card"><i class="fas fa-bug"></i> Vulnerability Assessment</div>
+                        <div class="skill-card"><i class="fas fa-skull-crossbones"></i> Penetration Testing</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3><i class="fas fa-brain"></i> Soft Skills</h3>
+                    <div class="skills-grid soft">
+                        <div class="skill-card">Analytical Thinking</div>
+                        <div class="skill-card">Problem Solving</div>
+                        <div class="skill-card">Attention to Detail</div>
+                        <div class="skill-card">Fast Learning</div>
+                        <div class="skill-card">Teamwork</div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3><i class="fas fa-chalkboard-teacher"></i> Training</h3>
+                    <div class="training-card">
+                        <h3>National Telecommunication Institute (NTI)</h3>
+                        <p class="date">On-site Training — 2025</p>
+                        <p>Built end-to-end machine learning solutions addressing real-world business and educational problems. Designed data preprocessing pipelines, including cleaning, encoding, and feature scaling using Pandas and Scikit-learn. Trained and evaluated supervised ML models (classification & regression) using XGBoost and Scikit-learn.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION: PROJECTS ================= -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2><i class="fas fa-project-diagram"></i> My Projects</h2>
+                    <p>Hands-on security experience</p>
+                </div>
+
+                <div class="projects-showcase">
+                    <div class="project-card-full">
+                        <div class="project-icon-large"><i class="fas fa-map-marked-alt"></i></div>
+                        <div class="project-details">
+                            <h3>Network Scanning & Vulnerability Assessment</h3>
+                            <p>Conducted a basic network scan to identify active devices and potential vulnerabilities using industry-standard tools.</p>
+                            <div class="project-list">
+                                <h4>What I Did:</h4>
+                                <ul>
+                                    <li>Used Nmap to scan local network and detect open ports</li>
+                                    <li>Identified running services on each device</li>
+                                    <li>Analyzed potential security risks based on open ports</li>
+                                    <li>Documented findings and suggested basic security improvements</li>
+                                </ul>
+                            </div>
+                            <div class="tools-used">
+                                <span><i class="fas fa-toolbox"></i> Nmap</span>
+                                <span><i class="fas fa-chart-line"></i> Wireshark</span>
+                                <span><i class="fas fa-chart-simple"></i> Network Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card-full">
+                        <div class="project-icon-large"><i class="fas fa-fish"></i></div>
+                        <div class="project-details">
+                            <h3>Phishing Awareness Simulation</h3>
+                            <p>Simulated a phishing attack scenario to understand how cyber attacks target users and how to prevent them.</p>
+                            <div class="project-list">
+                                <h4>What I Did:</h4>
+                                <ul>
+                                    <li>Studied common phishing techniques and attack methods</li>
+                                    <li>Created a mock phishing email example (for educational purposes)</li>
+                                    <li>Identified red flags in suspicious emails</li>
+                                    <li>Suggested best practices to avoid phishing attacks</li>
+                                </ul>
+                            </div>
+                            <div class="tools-used">
+                                <span><i class="fas fa-mask"></i> Social Engineering</span>
+                                <span><i class="fas fa-chart-simple"></i> Threat Analysis</span>
+                                <span><i class="fas fa-shield-heart"></i> Security Awareness</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SECTION: CONTACT ================= -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2><i class="fas fa-paper-plane"></i> Contact Me</h2>
+                    <p>Let's connect and secure the digital world together</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-card">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:zam21893@gmail.com">zam21893@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+201009298144">+20 10 09298144</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <a href="https://www.linkedin.com/in/mohamed-abdel-azim-95362b353" target="_blank">linkedin.com/in/mohamed-abdel-azim</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-card">
+                        <form id="contactForm" action="#" method="post">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                            <textarea rows="5" placeholder="Your Message"></textarea>
+                            <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Mohamed Abdel-Azim — Secure & Ethical</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
